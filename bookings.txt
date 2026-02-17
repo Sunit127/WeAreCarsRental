@@ -1,0 +1,2180 @@
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-27 18:40:17
+        Name: jdwljd kcksdl
+        Address: jfms
+        Age: 12
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Diesel
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £855
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-27 18:43:22
+        Name: Sunit  Sah
+        Address: Janakpur
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Petrol
+        Rental Days: 24
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £963
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-27 18:50:47
+        Name: Sunit Shah
+        Address: Bharatpur
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Petrol
+        Rental Days: 26
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £960
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-27 18:52:22
+        Name: Abc Hy
+        Address: BYe
+        Age: 88
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Hybrid
+        Rental Days: 29
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £1153
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-27 18:56:51
+        Name: jggx xkasx
+        Address: jj
+        Age: 22
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Hybrid
+        Rental Days: 28
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £1060
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-27 19:02:46
+        Name: Sunit Sah
+        Address: Janakpur
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Hybrid
+        Rental Days: 34
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £1338
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-27 19:08:05
+        Name:  sah
+        Address: janakpur
+        Age: 45
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Diesel
+        Rental Days: 45
+        Unlimited Mileage: No
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £1265
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-27 19:13:21
+        Name: sunit sah
+        Email: Sunitsah05@gmail.com
+        Address: Janakpur
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Diesel
+        Rental Days: 26
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £1012
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-27 19:33:19
+        Name: ehewih djewkd
+        Email: dkjjf
+        Address: dkjf
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Diesel
+        Rental Days: 12
+        Unlimited Mileage: No
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £374
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-27 19:35:25
+        Name: kfkerfjfe,f fkjejkfekfel
+        Address: lfre
+        Age: 23
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Hybrid
+        Rental Days: 34
+        Unlimited Mileage: No
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £998
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-27 19:36:18
+        Name: sunit sah
+        Address: jankpur
+        Age: 23
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Diesel
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £880
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-27 19:42:44
+        Name: sunit sah
+        Address: bhartpur
+        Age: 22
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Diesel
+        Rental Days: 24
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £915
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-27 19:44:00
+        Name: hy kk
+        Address: kk
+        Age: 18
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Diesel
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £880
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-27 20:19:48
+        Name: Sunit Sah
+        Address: jankapur
+        Age: 22
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Diesel
+        Rental Days: 34
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £1265
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-27 21:26:40
+        Name: djkd kdjls
+        Email: dlkfke
+        Address: clksc
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: City
+        Fuel Type: Full Electric
+        Rental Days: 23
+        Unlimited Mileage: No
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £671
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-28 07:09:28
+        Name: dckjdsj rger
+        Address: grdg
+        Age: 14
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Diesel
+        Rental Days: 23
+        Unlimited Mileage: No
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £671
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-28 08:25:47
+        Name: Sunit Shah
+        Address: Bhartpur
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Hybrid
+        Rental Days: 25
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £1005
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-28 08:46:13
+        Name: Sunit  Sah
+        Address: Bharatpur
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Full Electric
+        Rental Days: 24
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £988
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-28 10:51:59
+        Name: Arbin giri
+        Address: gahsjkd
+        Age: 24
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Hybrid
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £931
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-28 11:25:51
+        Name: rahul  kumar
+        Address: bharatpur-10
+        Age: 29
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Hybrid
+        Rental Days: 10
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £455
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-28 12:26:11
+        Name: ssgf hjujhk
+        Address: jkbhjn
+        Age: 23
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Diesel
+        Rental Days: 22
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £845
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-28 12:52:40
+        Name: sunit sah
+        Address: bharatpur
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Diesel
+        Rental Days: 22
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £889
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-28 12:54:31
+        Name: ww 
+        Address: fkejf
+        Age: 44
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Petrol
+        Rental Days: 22
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £820
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-28 13:06:01
+        Name: sunit sah
+        Address: bharatpur
+        Age: 19
+        License Valid: No
+        -------------------------------
+        Car Type: City
+        Fuel Type: Diesel
+        Rental Days: 22
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £770
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-28 13:19:38
+        Name: Sunit Sah
+        Address: Bharatpur
+        Age: 22
+        License Valid: Yes
+        -------------------------------
+        Car Type: SUV
+        Fuel Type: Hybrid
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £946
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-28 18:10:20
+        Name: Sunit  Sah
+        Address: Bharatpur
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Hybrid
+        Rental Days: 34
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £1270
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-28 18:28:08
+        Name: Sunit Sah
+        Address: 
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Diesel
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £901
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-28 18:29:00
+        Name: Sunit 
+        Address: Sah
+        Age: 20
+        License Valid: No
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Hybrid
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £931
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-28 18:42:46
+        Name: sah sah
+        Address: hjsd
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Diesel
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £855
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-28 18:49:44
+        Name: grg rgre
+        Address: rgr
+        Age: 18
+        License Valid: No
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Diesel
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £880
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-29 03:26:28
+        Name: sunit sah
+        Address: kdd
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Diesel
+        Rental Days: 3
+        Unlimited Mileage: No
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £125
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-29 10:42:33
+        Name: dvff dfd
+        Address: efe
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Hybrid
+        Rental Days: 22
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £875
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Confirmation ====
+        Date/Time: 2025-03-29 10:46:33
+        Name: wd wdwd
+        Address: wdw
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Hybrid
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £885
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Confirmation ====
+        Date/Time: 2025-03-29 10:50:54
+        Name: qw rr
+        Address: tt
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: City
+        Fuel Type: Diesel
+        Rental Days: 23
+        Unlimited Mileage: No
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £621
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Confirmation ====
+        Date/Time: 2025-03-29 10:53:10
+        Name: xx xx
+        Address: xx
+        Age: 21
+        License Valid: Yes
+        -------------------------------
+        Car Type: City
+        Fuel Type: Hybrid
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £835
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Confirmation ====
+        Date/Time: 2025-03-29 11:19:30
+        Name: Sunit Sah
+        Address: Janakpur
+        Age: 19
+        License Valid: No
+        -------------------------------
+        Car Type: City
+        Fuel Type: Diesel
+        Rental Days: 23
+        Unlimited Mileage: No
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £621
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-29 11:21:45
+        Name: eefe efe
+        Address: efe
+        Age: 20
+        License Valid: No
+        -------------------------------
+        Car Type: City
+        Fuel Type: Diesel
+        Rental Days: 23
+        Unlimited Mileage: No
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £621
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-29 11:41:13
+        Name: yy rr
+        Address: rrr
+        Age: 18
+        License Valid: Yes
+        -------------------------------
+        Car Type: City
+        Fuel Type: Diesel
+        Rental Days: 3
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £105
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Confirmation ====
+        Date/Time: 2025-03-29 11:44:10
+        Name: iu reer
+        Address: rrt
+        Age: 22
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Petrol
+        Rental Days: 22
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £845
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Confirmation ====
+        Date/Time: 2025-03-29 11:57:52
+        Name: rr rr
+        Address: rr
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: City
+        Fuel Type: Hybrid
+        Rental Days: 13
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £485
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Receipt ====
+        Date/Time: 2025-03-29 16:23:52
+        Name: ww ee
+        Address: ee
+        Age: 18
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Diesel
+        Rental Days: 323
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £11355
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Confirmation ====
+        Date/Time: 2025-03-29 19:06:53
+        Name: jhjh jhhkj
+        Address: kj
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: SUV
+        Fuel Type: Petrol
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £870
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Confirmation ====
+        Date/Time: 2025-03-29 19:34:51
+        Name: Sunit Sah
+        Address: Janakpur
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Diesel
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £855
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Confirmation ====
+        Date/Time: 2025-03-29 20:00:06
+        Name: ss gg
+        Address: gg
+        Age: 21
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Diesel
+        Rental Days: 23
+        Unlimited Mileage: No
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £650
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Confirmation ====
+        Date/Time: 2025-03-29 20:01:16
+        Name: Sunit Sah
+        Address: Bharatpur
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Hybrid
+        Rental Days: 13
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £535
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Confirmation ====
+        Date/Time: 2025-03-29 20:10:43
+        Name: Sunit Sah
+        Address: Bharatpur
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Petrol
+        Rental Days: 28
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £1086
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Confirmation ====
+        Date/Time: 2025-03-29 20:18:14
+        Name: Sunit Sah
+        Address: Bharatpur
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Diesel
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £901
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Confirmation ====
+        Date/Time: 2025-03-29 20:20:35
+        Name: ggh thg
+        Address: jhh
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Diesel
+        Rental Days: 12
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £494
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Confirmation ====
+        Date/Time: 2025-03-29 20:23:50
+        Name: hjkh jbnkj
+        Address: nnk
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: City
+        Fuel Type: Diesel
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £851
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Confirmation & Receipt ====
+        Date/Time: 2025-03-29 20:28:44
+        Name: jkj lk
+        Address: ljl
+        Age: 18
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Diesel
+        Rental Days: 12
+        Unlimited Mileage: No
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £350
+        ===================================
+        
+
+
+        ==== WeAreCars Booking Confirmation & Receipt ====
+        Date/Time: 2025-03-29 20:45:55
+        Name: trtr ugjhuhk
+        Address: jhnjh
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Diesel
+        Rental Days: 12
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £470
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt ====
+        Date/Time: 2025-03-29 20:47:12
+        Name: fgjghjhk bjhk,jlm.
+        Address: ,mk.nbj,mn
+        Age: 21
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Diesel
+        Rental Days: 12
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £495
+        ===================================
+        
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+Date/Time: 2025-03-29 20:56:52
+Name: sunit sah
+Address: kljlkjlkj
+Age: 21
+License Valid: Yes
+-------------------------------
+Car Type: Sports
+Fuel Type: Diesel
+Rental Days: 12
+Unlimited Mileage: Yes
+Breakdown Cover: No
+-------------------------------
+Total Cost: £495
+===================================
+
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-29 21:06:33
+        Name: fhgkjh bn,knj
+        Address: ,nk,n.l
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Diesel
+        Rental Days: 13
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £505
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-29 21:49:52
+        Name: Sunit Sah
+        Address: janakpur
+        Age: 21
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Diesel
+        Rental Days: 28
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £1030
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-29 21:57:26
+        Name: Sunit Sah
+        Address: Janakpur
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Full Electric
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £951
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-29 21:59:38
+        Name: jhk hhnk
+        Address: nmn,nm;
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: SUV
+        Fuel Type: Diesel
+        Rental Days: 28
+        Unlimited Mileage: No
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £821
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-29 22:58:41
+        Name: ijk knlkn
+        Address: nnlnk
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Petrol
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £926
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-29 22:59:33
+        Name: hjhiol lml
+        Address: jhjlkkl
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Petrol
+        Rental Days: 13
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £530
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-29 23:35:10
+        Name: Sunit Sah
+        Address: Lanku-9
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Diesel
+        Rental Days: 24
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £915
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt ====
+        Date/Time: 2025-03-29 23:52:41
+        Name: Sunit Sah
+        Address: SSS
+        Age: 18
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Diesel
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £880
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt ====
+        Date/Time: 2025-03-29 23:54:22
+        Name: ihjpio lkhjplkj
+        Address: kjliuj;
+        Age: 22
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Hybrid
+        Rental Days: 22
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £850
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt ====
+        Date/Time: 2025-03-29 23:57:20
+        Name: ssss jgjhh
+        Address: jknj,
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Diesel
+        Rental Days: 22
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £820
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt ====
+        Date/Time: 2025-03-30 00:00:40
+        Name: hhjlKH JMLK
+        Address: lnkml
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Petrol
+        Rental Days: 11
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £435
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 01:09:24
+        Name: Sunit Sah
+        Address: Bhartpur-9
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Diesel
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £880
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 09:13:12
+        Name: Suu nkjk
+        Address: jk.
+        Age: 21
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Hybrid
+        Rental Days: 28
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £1085
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 10:27:41
+        Name: Rites Ray
+        Address: Bharatpur
+        Age: 23
+        License Valid: Yes
+        -------------------------------
+        Car Type: SUV
+        Fuel Type: Diesel
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £870
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 10:39:35
+        Name: 978 Sah
+        Address: Bharatpur
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Petrol
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £855
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 12:26:43
+        Name: Sunit Sah
+        Address: Bharatpur
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Hybrid
+        Rental Days: 27
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £1050
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 12:27:38
+        Name: jhlh bkjb,
+        Address: jhlkjl
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Hybrid
+        Rental Days: 25
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £980
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 12:50:55
+        Name: Sunit Sah
+        Address: Bharatpur
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: City
+        Fuel Type: Diesel
+        Rental Days: 24
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £840
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 13:04:45
+        Name: Sunit Sah
+        Address: Bharatpur
+        Age: 21
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Petrol
+        Rental Days: 22
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £845
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 13:25:51
+        Name: Sunit Sah
+        Address: Bharatpur-23
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Diesel
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £880
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 14:10:40
+        Name: Sunit Sah
+        Address: Bharatpur-7
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Petrol
+        Rental Days: 24
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £915
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 14:33:00
+        Name: Sunit Sah
+        Address: Janakpur
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Petrol
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £855
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 14:53:18
+        Name: Sunit Sah
+        Address: Janakpur-2
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Diesel
+        Rental Days: 22
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £820
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 15:08:05
+        Name: Sunit Sah
+        Address: Bharatpur-9
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: City
+        Fuel Type: Petrol
+        Rental Days: 28
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £980
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 15:09:33
+        Name: Rajendra Dhakal
+        Address: Nawalpur-16
+        Age: 20
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Petrol
+        Rental Days: 27
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £1074
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 15:36:08
+        Name: Sunit Sah
+        Address: Janakpur
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Full Electric
+        Rental Days: 13
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £606
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 15:58:47
+        Name: Sunit Sah
+        Address: Bharatpur-9
+        Age: 22
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Diesel
+        Rental Days: 28
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £1055
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 16:00:37
+        Name: Rajendra Dhakal
+        Address: Nawalpur
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Petrol
+        Rental Days: 28
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £1055
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 16:01:10
+        Name: Sunit Sah
+        Address: Janakpur
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Full Electric
+        Rental Days: 28
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £1136
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 16:04:17
+        Name: Anit Sah
+        Address: Bharatpur
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Petrol
+        Rental Days: 22
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £889
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 17:36:05
+        Name: Sneha Wagle
+        Address: Bharatpur Manakamna chowck-11
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Petrol
+        Rental Days: 28
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £1111
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 18:06:57
+        Name: Sunit Sah
+        Address: Bharatpur, Lanku-4
+        Email: 
+        Age: 18
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Petrol
+        Rental Days: 22
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £820
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 21:12:43
+        Name: sneha wagle
+        Address: bharatpur-9
+        Email: 
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Sports
+        Fuel Type: Petrol
+        Rental Days: 23
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £880
+        ===================================
+        
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 21:54:30
+        Name: Sunit Sah
+        Address: Janakpur
+        Email: sunitsah05@gmail.com
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: Family
+        Fuel Type: Petrol
+        Rental Days: 28
+        Unlimited Mileage: Yes
+        Breakdown Cover: No
+        -------------------------------
+        Total Cost: £1030
+        ===================================
+        
+
+
+==== WeAreCars Booking Confirmation & Receipt====
+    Date/Time: 2025-03-30 22:38:01
+    Name: Sunit Sah
+    Address: Bharatpur
+    Email: sunitsah05@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: Sports
+    Fuel Type: Petrol
+    Rental Days: 28
+    Unlimited Mileage: Yes
+    Breakdown Cover: Yes
+    -------------------------------
+    Total Cost: £1111
+    ===================================
+    
+
+
+    ==== WeAreCars Booking Confirmation & Receipt====
+        Date/Time: 2025-03-30 22:07:56
+        Name: Sunit Sah
+        Address: Bhartpur
+        Email: sunitsah05@gmail.com
+        Age: 19
+        License Valid: Yes
+        -------------------------------
+        Car Type: SUV
+        Fuel Type: Petrol
+        Rental Days: 28
+        Unlimited Mileage: Yes
+        Breakdown Cover: Yes
+        -------------------------------
+        Total Cost: £1101
+        ===================================
+        
+
+
+==== WeAreCars Booking Confirmation & Receipt====
+    Date/Time: 2025-03-30 23:05:46
+    Name: sunit sah
+    Address: bharatpur
+    Email: sunitsah08@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: Family
+    Fuel Type: Hybrid
+    Rental Days: 28
+    Unlimited Mileage: Yes
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £1060
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt====
+    Date/Time: 2025-03-30 23:07:52
+    Name: Sneha Wagle
+    Address: Bharatpur
+    Email: sunitsah05@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: Sports
+    Fuel Type: Petrol
+    Rental Days: 27
+    Unlimited Mileage: Yes
+    Breakdown Cover: Yes
+    -------------------------------
+    Total Cost: £1074
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt====
+    Date/Time: 2025-03-30 23:11:00
+    Name: Umanga Koirala
+    Address: Gitanagar
+    Email: umangakoirala7@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: Sports
+    Fuel Type: Petrol
+    Rental Days: 28
+    Unlimited Mileage: Yes
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £1055
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt====
+    Date/Time: 2025-03-30 23:58:37
+    Name: Sunit Sah
+    Address: Bharatpur
+    Email: sunitsah05@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: Sports
+    Fuel Type: Petrol
+    Rental Days: 28
+    Unlimited Mileage: Yes
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £1055
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt====
+    Date/Time: 2025-03-31 00:19:48
+    Name: Umanga Koirala
+    Address: Gitanagar
+    Email: umangakoirala7@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: Sports
+    Fuel Type: Petrol
+    Rental Days: 28
+    Unlimited Mileage: Yes
+    Breakdown Cover: Yes
+    -------------------------------
+    Total Cost: £1111
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt====
+    Date/Time: 2025-03-31 09:26:48
+    Name: Sunit Sah
+    Address: Bharatpur
+    Email: santoshsah0703@gmail.com
+    Age: 18
+    License Valid: Yes
+    -------------------------------
+    Car Type: Sports
+    Fuel Type: Petrol
+    Rental Days: 28
+    Unlimited Mileage: Yes
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £1055
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-03-31 13:46:34
+    Name: Sanjay Sah
+    Address: Janakpur
+    Email: sahsanjay53624@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: Sports
+    Fuel Type: Petrol
+    Rental Days: 1
+    Unlimited Mileage: No
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £100
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-03-31 19:37:48
+    Name: sunit Sah
+    Address: bharatpur
+    Email: sunitsah05@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: Sports
+    Fuel Type: Petrol
+    Rental Days: 28
+    Unlimited Mileage: Yes
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £1055
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-03-31 22:09:10
+    Name: Subasha Adhikari
+    Address: bharatpur
+    Email: mail.subashadhikari@gmail.com
+    Age: 20
+    License Valid: Yes
+    -------------------------------
+    Car Type: City
+    Fuel Type: Full Electric
+    Rental Days: 22
+    Unlimited Mileage: Yes
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £820
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-01 00:14:36
+    Name: Sunit Sah
+    Address: Bharatpur-9
+    Email: sunitsah05@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: SUV
+    Fuel Type: Hybrid
+    Rental Days: 26
+    Unlimited Mileage: Yes
+    Breakdown Cover: Yes
+    -------------------------------
+    Total Cost: £1057
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-01 07:11:04
+    Name: Smiriti Poudel
+    Address: Gaindakot
+    Email: paudelsmriti560@gmail.com
+    Age: 18
+    License Valid: Yes
+    -------------------------------
+    Car Type: Family
+    Fuel Type: Diesel
+    Rental Days: 3
+    Unlimited Mileage: Yes
+    Breakdown Cover: Yes
+    -------------------------------
+    Total Cost: £161
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-01 08:53:55
+    Name: Aysuha Rayamajhi
+    Address: Bharatpur-10
+    Email: ayusharayamajhi5@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: Sports
+    Fuel Type: Hybrid
+    Rental Days: 22
+    Unlimited Mileage: Yes
+    Breakdown Cover: Yes
+    -------------------------------
+    Total Cost: £919
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-01 09:59:59
+    Name: Laxmi Tamang
+    Address: Bharatpur-11
+    Email: laxmiwaiba075@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: Sports
+    Fuel Type: Hybrid
+    Rental Days: 5
+    Unlimited Mileage: No
+    Breakdown Cover: Yes
+    -------------------------------
+    Total Cost: £240
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-02 10:45:09
+    Name: Arjan Poudel
+    Address: Bharatpur
+    Email: paarjan84@gmail.com
+    Age: 20
+    License Valid: Yes
+    -------------------------------
+    Car Type: Sports
+    Fuel Type: Petrol
+    Rental Days: 28
+    Unlimited Mileage: Yes
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £1055
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-02 10:45:57
+    Name: Arjan Poudel
+    Address: Bharatpur
+    Email: paarjan84@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: Sports
+    Fuel Type: Petrol
+    Rental Days: 22
+    Unlimited Mileage: Yes
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £845
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-02 12:52:53
+    Name: Sunit Sah
+    Address: Bharatpur-99
+    Email: sunitsah05@gmail.com
+    Age: 98
+    License Valid: Yes
+    -------------------------------
+    Car Type: City
+    Fuel Type: Petrol
+    Rental Days: 23
+    Unlimited Mileage: No
+    Breakdown Cover: Yes
+    -------------------------------
+    Total Cost: £621
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-02 13:01:48
+    Name: Sunit Sah
+    Address: gfjghkj
+    Email: sunitsah05@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: Family
+    Fuel Type: Diesel
+    Rental Days: 26
+    Unlimited Mileage: Yes
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £960
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-02 13:07:31
+    Name: sunit Sah
+    Address: kghk,jn
+    Email: sunitsah05@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: Sports
+    Fuel Type: Diesel
+    Rental Days: 23
+    Unlimited Mileage: No
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £650
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-02 13:12:56
+    Name: Saurab Ghos
+    Address: Bharatpur
+    Email: saurasisg@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: Family
+    Fuel Type: Diesel
+    Rental Days: 23
+    Unlimited Mileage: Yes
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £855
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-02 13:25:30
+    Name: fyitgiukhouyhg gjnlhjnkbhk
+    Address: gjbnklkj
+    Email: sujitaranabhar017@gmail.com
+    Age: 18
+    License Valid: Yes
+    -------------------------------
+    Car Type: Family
+    Fuel Type: Hybrid
+    Rental Days: 23
+    Unlimited Mileage: No
+    Breakdown Cover: Yes
+    -------------------------------
+    Total Cost: £701
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-02 13:28:08
+    Name: gujhuo UGKHIOJ
+    Address: ouhjituyh
+    Email: sujitaranabhat017@gmail.com
+    Age: 20
+    License Valid: Yes
+    -------------------------------
+    Car Type: Sports
+    Fuel Type: Diesel
+    Rental Days: 23
+    Unlimited Mileage: Yes
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £880
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-03 07:59:38
+    Name: uyihjhgu yyuiuyhu
+    Address: gfhjihjg67898765
+    Email: sunitsah05@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: Family
+    Fuel Type: Diesel
+    Rental Days: 3
+    Unlimited Mileage: No
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £125
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-03 08:23:26
+    Name: Sajesh piya
+    Address: Bharatpur
+    Email: sajupiya00@gmail.com
+    Age: 26
+    License Valid: Yes
+    -------------------------------
+    Car Type: Family
+    Fuel Type: Petrol
+    Rental Days: 23
+    Unlimited Mileage: No
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £625
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-03 09:08:10
+    Name: Jenishr Shrestha
+    Address: Bharatpur-2
+    Email: jenishshrestha1234@gmail.com
+    Age: 20
+    License Valid: Yes
+    -------------------------------
+    Car Type: Family
+    Fuel Type: Diesel
+    Rental Days: 23
+    Unlimited Mileage: Yes
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £855
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-04 05:19:20
+    Name: Sunit Sah
+    Address: Janakpur-11
+    Email: sunitsah05@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: Sports
+    Fuel Type: Petrol
+    Rental Days: 13
+    Unlimited Mileage: No
+    Breakdown Cover: Yes
+    -------------------------------
+    Total Cost: £426
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-04 05:22:26
+    Name: dkbldjkn hukjljb
+    Address: hgukhjlihu
+    Email: sunitsah08@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: Family
+    Fuel Type: Diesel
+    Rental Days: 22
+    Unlimited Mileage: Yes
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £820
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-04 05:53:40
+    Name: Sunit Sah
+    Address: Janakpur-2
+    Email: sunitsah05@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: Sports
+    Fuel Type: Petrol
+    Rental Days: 23
+    Unlimited Mileage: Yes
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £880
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-04 05:56:36
+    Name: Rajendra Dhakal
+    Address: Janakapur
+    Email: sunitsah08@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: Family
+    Fuel Type: Diesel
+    Rental Days: 2
+    Unlimited Mileage: Yes
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £120
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-04 08:42:27
+    Name: Sunit Sah
+    Address: Janakpur
+    Email: sunitsah05@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: City
+    Fuel Type: Diesel
+    Rental Days: 22
+    Unlimited Mileage: No
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £550
+    ===================================
+    
+
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2026-02-17 14:32:42
+    Name: Sunit Sah
+    Address: Janakpur
+    Email: sunitsah13@gmail.com
+    Age: 21
+    License Valid: Yes
+    -------------------------------
+    Car Type: Sports
+    Fuel Type: Diesel
+    Rental Days: 22
+    Unlimited Mileage: Yes
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £845
+    ===================================
+    
+

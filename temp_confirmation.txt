@@ -1,0 +1,18 @@
+
+==== WeAreCars Booking Confirmation & Receipt ====
+    Date/Time: 2025-04-04 05:53:40
+    Name: Sunit Sah
+    Address: Janakpur-2
+    Email: sunitsah05@gmail.com
+    Age: 19
+    License Valid: Yes
+    -------------------------------
+    Car Type: Sports
+    Fuel Type: Petrol
+    Rental Days: 23
+    Unlimited Mileage: Yes
+    Breakdown Cover: No
+    -------------------------------
+    Total Cost: £880
+    ===================================
+    
